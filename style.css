@@ -1,0 +1,183 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffe4ec, #fff0f5, #ffd6e7);
+    color: #8e4162;
+    overflow-x: hidden;
+}
+
+.screen {
+    display: none;
+    min-height: 100vh;
+    padding: 35px 20px 80px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+}
+
+.screen.active {
+    display: flex;
+    animation: appear 0.8s ease;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.88);
+    width: 100%;
+    max-width: 480px;
+    padding: 40px 30px;
+    border-radius: 30px;
+    text-align: center;
+    border: 3px solid #ffb6ce;
+    box-shadow: 0 15px 40px rgba(190, 90, 130, 0.15);
+}
+
+.top-decoration {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.big-icon {
+    font-size: 65px;
+    margin: 15px 0;
+    animation: bounce 2s infinite;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    color: #e75480;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #d94d7b;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+    color: #86516a;
+}
+
+.small-text {
+    font-size: 12px;
+    font-style: italic;
+    color: #b46c89;
+}
+
+.special-text {
+    color: #e75480;
+    font-weight: 700;
+}
+
+.cake {
+    font-size: 65px;
+    margin: 20px;
+}
+
+button {
+    background: linear-gradient(135deg, #ff80a9, #e75480);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 25px;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 0 6px 15px rgba(231, 84, 128, 0.25);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(231, 84, 128, 0.3);
+}
+
+.music-button {
+    position: fixed;
+    bottom: 55px;
+    right: 18px;
+    z-index: 10;
+    font-size: 12px;
+    padding: 12px 17px;
+    margin: 0;
+}
+
+footer {
+    position: fixed;
+    bottom: 12px;
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+    color: #ad6581;
+    z-index: 5;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 20px;
+    pointer-events: none;
+    z-index: 1;
+    animation: floatUp 6s linear forwards;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    .big-icon {
+        font-size: 55px;
+    }
+}

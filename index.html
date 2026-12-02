@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Birthday Surprise ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hearts" id="hearts"></div>
+
+    <!-- WELCOME SCREEN -->
+    <section class="screen active" id="welcome">
+        <div class="card">
+            <div class="top-decoration">🎀 🌷 🎀</div>
+            <div class="big-icon">💌</div>
+
+            <h1>Hey, Birthday Girl!</h1>
+
+            <p>
+                Someone has prepared a little surprise
+                just for you...
+            </p>
+
+            <p class="small-text">
+                Warning: May contain excessive sweetness
+                and questionable jokes. 😂
+            </p>
+
+            <button onclick="openSurprise()">
+                Open Your Surprise 💗
+            </button>
+        </div>
+    </section>
+
+    <!-- BIRTHDAY SCREEN -->
+    <section class="screen" id="birthday">
+        <div class="card birthday-card">
+
+            <div class="top-decoration">🌸 ✨ 🌸</div>
+
+            <div class="big-icon">🎂</div>
+
+            <h1>Happy Birthday!</h1>
+
+            <h2 class="her-name">To My Special Friend ♡</h2>
+
+            <p>
+                Another year older, but don't worry...
+                you're still not old enough to act mature. 😂
+            </p>
+
+            <p>
+                I hope your special day is filled with
+                happiness, laughter, good food, and
+                unlimited blessings!
+            </p>
+
+            <div class="cake">🎂</div>
+
+            <button onclick="showMessage()">
+                Read Your Birthday Message 💌
+            </button>
+        </div>
+    </section>
+
+    <!-- MESSAGE SCREEN -->
+    <section class="screen" id="message">
+        <div class="card">
+
+            <div class="big-icon">💗</div>
+
+            <h1>A Little Message For You</h1>
+
+            <p>
+                Happy Birthday to one of the most wonderful
+                people I know!
+            </p>
+
+            <p>
+                Thank you for being such a fun person to be
+                around. Keep smiling, keep laughing, and
+                never stop being your amazing self.
+            </p>
+
+            <p>
+                May all your wishes come true...
+                except the ones that require you to
+                wake up early. HAHAHA! 😂
+            </p>
+
+            <p>
+                Always remember that you deserve all the
+                beautiful things life has to offer.
+            </p>
+
+            <p class="special-text">
+                Stay happy, stay pretty, and stay awesome! ♡
+            </p>
+
+            <button onclick="showFinal()">
+                One Last Surprise! 🎁
+            </button>
+        </div>
+    </section>
+
+    <!-- FINAL SCREEN -->
+    <section class="screen" id="final">
+        <div class="card">
+
+            <div class="big-icon">🎁</div>
+
+            <h1>That's All For Now!</h1>
+
+            <p>
+                I hope this little surprise made you smile.
+            </p>
+
+            <h2>Enjoy your special day! 💕</h2>
+
+            <div class="big-icon">🌷 🧁 💗</div>
+
+            <p class="special-text">
+                From your friend, with lots of smiles ♡
+            </p>
+
+            <button onclick="restart()">
+                See It Again ↻
+            </button>
+        </div>
+    </section>
+
+    <!-- MUSIC -->
+    <audio id="birthdayMusic" loop>
+        <source src="music/birthday-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-button" id="musicButton"
+        onclick="toggleMusic()">
+        🎵 Music: OFF
+    </button>
+
+    <footer>
+        Made with ♡ just for you
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
